@@ -305,6 +305,27 @@ body {
   font-size: 0.9em;
 }
 
+.reference-result {
+  margin-top: 20px;
+  padding: 15px 20px;
+  background: white;
+  border-left: 4px solid #667eea;
+  border-radius: 8px;
+  font-size: 1.05em;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.reference-result strong {
+  color: #333;
+  margin-right: 8px;
+}
+
+.reference-result .highlight {
+  color: #667eea;
+  font-weight: bold;
+  font-size: 1.15em;
+}
+
 @media (max-width: 768px) {
   .hero h1 {
     font-size: 2em;
